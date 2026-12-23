@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root {
+      --bg: #f9f9fa;
+      --text: #15141a;
+      --label: #5b5b66;
+      --bar-bg: #e0e0e6;
+      --green: #2ac35d;
+      --orange: #ff9f2b;
+      --red: #ff4f5e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #23222b;
+        --text: #f9f9fa;
+        --label: #a7a7b0;
+        --bar-bg: #3a3844;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-width: 280px;
+      padding: 16px;
+      font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 15px;
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      margin: 6px 0;
+      color: var(--label);
+      font-size: 13px;
+    }
+
+    .metric strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .bar-track {
+      position: relative;
+      height: 12px;
+      margin: 12px 0 8px 0;
+      background: var(--bar-bg);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 6px;
+      transition: width 0.25s ease, background-color 0.25s ease;
+      background-color: var(--green);
+    }
+
+    .bar-fill.orange { background-color: var(--orange); }
+    .bar-fill.red { background-color: var(--red); }
+
+    .percent {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .percent.green { color: var(--green); }
+    .percent.orange { color: var(--orange); }
+    .percent.red { color: var(--red); }
+
+    #result.error {
+      color: var(--red);
+      text-align: center;
+      padding: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="result">
+    <h1 id="folderName">IMAP Quota</h1>
+    <div class="bar-track">
+      <div id="bar" class="bar-fill"></div>
+    </div>
+    <div id="percent" class="percent">—</div>
+    <div class="metric">
+      <span data-i18n="used">Used</span>
+      <strong id="used">—</strong>
+    </div>
+    <div class="metric">
+      <span data-i18n="limit">Limit</span>
+      <strong id="limit">—</strong>
+    </div>
+    <div class="metric">
+      <span data-i18n="free">Free</span>
+      <strong id="free">—</strong>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

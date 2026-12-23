@@ -1,0 +1,62 @@
+{
+  "extensionName": {
+    "message": "IMAP Quota",
+    "description": "Name of the extension."
+  },
+  "extensionDescription": {
+    "message": "Displays the quota of the currently viewed folder.",
+    "description": "Description of the extension."
+  },
+  "noMailFolder": {
+    "message": "No mail folder displayed",
+    "description": "Tooltip shown when no mail folder is displayed."
+  },
+  "quotaUnavailable": {
+    "message": "Quota unavailable",
+    "description": "Tooltip shown when the quota cannot be read."
+  },
+  "tooltipWithAccount": {
+    "message": "$1: $2%",
+    "description": "Tooltip showing account name and quota percentage. $1 is the account name, $2 is the percentage.",
+    "placeholders": {
+      "1": { "content": "$1" },
+      "2": { "content": "$2" }
+    }
+  },
+  "readingQuota": {
+    "message": "Reading quota…",
+    "description": "Initial text shown in the popup while loading."
+  },
+  "folder": {
+    "message": "Folder",
+    "description": "Label for the folder name in the popup."
+  },
+  "used": {
+    "message": "Used",
+    "description": "Label for the used space in the popup."
+  },
+  "limit": {
+    "message": "Limit",
+    "description": "Label for the quota limit in the popup."
+  },
+  "free": {
+    "message": "Free",
+    "description": "Label for the free space in the popup."
+  },
+  "occupation": {
+    "message": "Usage",
+    "description": "Label for the usage percentage in the popup."
+  },
+  "quotaUnavailablePopup": {
+    "message": "Quota unavailable for this folder or server.",
+    "description": "Message shown in the popup when quota is unavailable."
+  },
+  "readError": {
+    "message": "Unable to read quota.",
+    "description": "Error message shown in the popup."
+  },
+  "noFolderPopup": {
+    "message": "No mail folder displayed.",
+    "description": "Message shown in the popup when no folder is displayed."
+  }
+}

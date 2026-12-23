@@ -1,0 +1,62 @@
+{
+  "extensionName": {
+    "message": "Quota IMAP",
+    "description": "Nom de l'extension."
+  },
+  "extensionDescription": {
+    "message": "Affiche le quota du dossier actuellement consulté.",
+    "description": "Description de l'extension."
+  },
+  "noMailFolder": {
+    "message": "Aucun dossier de courrier affiché",
+    "description": "Infobulle affichée quand aucun dossier n'est affiché."
+  },
+  "quotaUnavailable": {
+    "message": "Quota indisponible",
+    "description": "Infobulle affichée quand le quota ne peut pas être lu."
+  },
+  "tooltipWithAccount": {
+    "message": "$1 : $2 %",
+    "description": "Infobulle affichant le nom du compte et le pourcentage du quota. $1 est le nom du compte, $2 est le pourcentage.",
+    "placeholders": {
+      "1": { "content": "$1" },
+      "2": { "content": "$2" }
+    }
+  },
+  "readingQuota": {
+    "message": "Lecture du quota…",
+    "description": "Texte initial affiché dans la popup pendant le chargement."
+  },
+  "folder": {
+    "message": "Dossier",
+    "description": "Étiquette du nom de dossier dans la popup."
+  },
+  "used": {
+    "message": "Utilisé",
+    "description": "Étiquette de l'espace utilisé dans la popup."
+  },
+  "limit": {
+    "message": "Limite",
+    "description": "Étiquette de la limite de quota dans la popup."
+  },
+  "free": {
+    "message": "Libre",
+    "description": "Étiquette de l'espace libre dans la popup."
+  },
+  "occupation": {
+    "message": "Occupation",
+    "description": "Étiquette du pourcentage d'occupation dans la popup."
+  },
+  "quotaUnavailablePopup": {
+    "message": "Quota indisponible pour ce dossier ou ce serveur.",
+    "description": "Message affiché dans la popup quand le quota est indisponible."
+  },
+  "readError": {
+    "message": "Impossible de lire le quota.",
+    "description": "Message d'erreur affiché dans la popup."
+  },
+  "noFolderPopup": {
+    "message": "Aucun dossier de courrier affiché.",
+    "description": "Message affiché dans la popup quand aucun dossier n'est affiché."
+  }
+}
